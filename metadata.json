@@ -1,0 +1,9 @@
+
+{
+  "name": "Gender AI",
+  "description": "A minimalist, high-performance AI assistant powered by Gender AI. Created by Adi Choubey.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
